@@ -21,7 +21,7 @@ class IdeaFactory extends Factory
         return [
             'user_id' => User::factory(),
             'title' => fake()->sentence(),
-            'decription' => fake()->paragraph(),
+            'description' => fake()->paragraph(),
             'links' => [fake()->url()],
         ];
     }
